@@ -1,0 +1,17 @@
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-mcp-adapters
+langchain-huggingface
+tavily-python
+arxiv
+python-dotenv
+groq
+llama-parse
+qdrant-client
+sentence-transformers
+chromadb
+pypdf
+requests
